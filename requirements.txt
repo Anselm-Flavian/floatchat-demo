@@ -1,0 +1,8 @@
+flask
+streamlit
+pandas
+pyarrow
+scikit-learn
+plotly
+python-dotenv
+requests
